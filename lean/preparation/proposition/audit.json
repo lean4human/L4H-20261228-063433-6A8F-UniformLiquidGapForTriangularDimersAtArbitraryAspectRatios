@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For side lengths thirty two and thirty three a matching exists by pairing the even coordinate into adjacent sites.",
+      "clause": "model",
+      "conclusion": "The equation concerns the ordinary unit-rate triangular-lattice lozenge dynamics.",
+      "definitions": "The Cartesian product of two cyclic groups has exactly the prescribed torus vertices. Each cover is a function of this finite carrier.",
+      "dependencies": "Uses the selected source geometry and moves in Sections 1 and 2, the finite configuration operator and the full-spectrum equivalence in Theorem 12.1.",
+      "hypotheses": "Positive lengths and the threshold of thirty two eliminate local wrapping degeneracies. Even area is assumed explicitly.",
+      "nonvacuity": "For arbitrarily large even-area periods, pairing adjacent sites along an even coordinate produces a valid matching and the described model has active lozenges.",
+      "quantifiers": "The side lengths are natural integers each at least the common threshold.",
+      "scope_and_credit": "The exact arbitrary-ratio question was already posed in Xu version one and is restated in version four. Moessner and Sondhi and Ralko and coauthors supply earlier physical and numerical context.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "In the horizontal matching on a thirty-two by thirty-three torus the direct replay finds 528 distinct active flips and all reversals return to the original.",
+      "clause": "moves",
+      "conclusion": "Composition of the two swaps exactly interchanges the two opposite sides. Each active lozenge contributes one rate-one difference.",
+      "definitions": "The opposite edge conditions detect the two alternating matchings on each four-vertex lozenge.",
+      "dependencies": "Uses the selected source geometry and moves in Sections 1 and 2, the finite configuration operator and the full-spectrum equivalence in Theorem 12.1.",
+      "hypotheses": "Only the specified nearest-neighbor directions are admitted on the even torus. The four lozenge corners are distinct.",
+      "nonvacuity": "For arbitrarily large even-area periods, pairing adjacent sites along an even coordinate produces a valid matching and the described model has active lozenges.",
+      "quantifiers": "Each vertex serves as an origin for all three specified unordered direction pairs.",
+      "scope_and_credit": "The exact arbitrary-ratio question was already posed in Xu version one and is restated in version four. Moessner and Sondhi and Ralko and coauthors supply earlier physical and numerical context.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every frozen covering has no active term. Any nonzero vector supported there has eigenvalue zero.",
+      "clause": "state",
+      "conclusion": "The restricted vector has exactly the finite configuration space of the pure-lozenge Hamiltonian.",
+      "definitions": "A valid covering is a fixed-point-free involution pairing each vertex to an allowed neighbor. The nonzero restriction is witnessed on a valid covering.",
+      "dependencies": "Uses the selected source geometry and moves in Sections 1 and 2, the finite configuration operator and the full-spectrum equivalence in Theorem 12.1.",
+      "hypotheses": "Only entries at valid coverings affect the equation. Flipping an active lozenge preserves validity.",
+      "nonvacuity": "For arbitrarily large even-area periods, pairing adjacent sites along an even coordinate produces a valid matching and the described model has active lozenges.",
+      "quantifiers": "All functions from the finite covering type to the complex numbers are quantified.",
+      "scope_and_credit": "The exact arbitrary-ratio question was already posed in Xu version one and is restated in version four. Moessner and Sondhi and Ralko and coauthors supply earlier physical and numerical context.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The source Theorem 12.1 and its proof on page 54 explicitly identify the branch gap with the smallest positive eigenvalue of the entire Hamiltonian.",
+      "clause": "spectrum",
+      "conclusion": "The equation is the full spectral eigenvector condition including all branches; frozen singleton states add zero eigenvalues only.",
+      "definitions": "The Hamiltonian sums the three orientations at all torus vertices. The row is the rate-one graph Laplacian.",
+      "dependencies": "Uses the selected source geometry and moves in Sections 1 and 2, the finite configuration operator and the full-spectrum equivalence in Theorem 12.1.",
+      "hypotheses": "The source uses positive eigenvalues of this self-adjoint finite operator. The two conditions require a nonzero eigenvector and its eigenvalue equation.",
+      "nonvacuity": "For arbitrarily large even-area periods, pairing adjacent sites along an even coordinate produces a valid matching and the described model has active lozenges.",
+      "quantifiers": "Every complex vector with a nonzero value on a valid covering enters the implication.",
+      "scope_and_credit": "The exact arbitrary-ratio question was already posed in Xu version one and is restated in version four. Moessner and Sondhi and Ralko and coauthors supply earlier physical and numerical context.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A constant function on a connected branch satisfies the zero equation; strict positivity deliberately excludes it.",
+      "clause": "eigenvalue",
+      "conclusion": "The final conclusion is exactly a common lower bound on each strictly positive eigenvalue.",
+      "definitions": "Scalar multiplication converts the real eigenvalue to the complex coefficient field of the configuration vector.",
+      "dependencies": "Uses the selected source geometry and moves in Sections 1 and 2, the finite configuration operator and the full-spectrum equivalence in Theorem 12.1.",
+      "hypotheses": "The equation is required on all valid coverings and the restriction is nonzero.",
+      "nonvacuity": "For arbitrarily large even-area periods, pairing adjacent sites along an even coordinate produces a valid matching and the described model has active lozenges.",
+      "quantifiers": "The eigenvalue parameter ranges over all real numbers satisfying strict positivity.",
+      "scope_and_credit": "The exact arbitrary-ratio question was already posed in Xu version one and is restated in version four. Moessner and Sondhi and Ralko and coauthors supply earlier physical and numerical context.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Theorem 12.1 fixes its gap independent of ratio but still chooses the size threshold after imposing a ratio bound; this target removes that dependence.",
+      "clause": "uniform",
+      "conclusion": "The target asserts the desired uniform extension of the pure-lozenge gap.",
+      "definitions": "The size threshold is a single integer, and the lower bound is a single positive real number.",
+      "dependencies": "Uses the selected source geometry and moves in Sections 1 and 2, the finite configuration operator and the full-spectrum equivalence in Theorem 12.1.",
+      "hypotheses": "The quantifiers do not constrain the ratio of side lengths or introduce a ratio-dependent constant.",
+      "nonvacuity": "For arbitrarily large even-area periods, pairing adjacent sites along an even coordinate produces a valid matching and the described model has active lozenges.",
+      "quantifiers": "One positive real gap and one natural threshold are chosen before either side length.",
+      "scope_and_credit": "The exact arbitrary-ratio question was already posed in Xu version one and is restated in version four. Moessner and Sondhi and Ralko and coauthors supply earlier physical and numerical context.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Direct checks for thirty-two by thirty-three, thirty-three by thirty-two and thirty-two by sixty-four distinguish even-area and unequal-side cases.",
+      "clause": "geometry",
+      "conclusion": "Rectangular tori of every admissible aspect ratio are included, including unbounded ratios.",
+      "definitions": "The cyclic coordinate groups and six nearest-neighbor differences implement the paper geometry.",
+      "dependencies": "Uses the selected source geometry and moves in Sections 1 and 2, the finite configuration operator and the full-spectrum equivalence in Theorem 12.1.",
+      "hypotheses": "Even product allows at least one even side and thus a perfect matching. No both-even assumption is present.",
+      "nonvacuity": "For arbitrarily large even-area periods, pairing adjacent sites along an even coordinate produces a valid matching and the described model has active lozenges.",
+      "quantifiers": "Both side lengths independently vary over all integers at least the fixed threshold, with even product.",
+      "scope_and_credit": "The exact arbitrary-ratio question was already posed in Xu version one and is restated in version four. Moessner and Sondhi and Ralko and coauthors supply earlier physical and numerical context.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b37cb702feba3464cffa65667bd4a98bd877abc2a1c477e4743cb0fa01c923fb",
+  "repository": "lean4human/L4H-20261228-063433-6A8F-UniformLiquidGapForTriangularDimersAtArbitraryAspectRatios",
+  "reviewer_operation": "site-review-xBIC-Or0W4h5G216NOkN3uPny3dJyN131oIkxIx7Q4Y",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen target covers the full arbitrary-ratio pure-lozenge spectral question from its defining geometry through the global positive eigenvalue lower bound. The source equivalence of branch and full gaps and the exact move rules were compared with the independent finite replay.",
+  "source_digest": "83f493093cb0fbbc0e3faef243aa6bd077c23a7f8f08ef73bce4591328282579",
+  "target_id": "proposition"
+}

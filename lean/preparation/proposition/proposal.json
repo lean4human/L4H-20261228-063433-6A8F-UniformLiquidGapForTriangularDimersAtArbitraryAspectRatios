@@ -1,0 +1,111 @@
+{
+  "clauses": [
+    {
+      "excerpt": "pure-lozenge",
+      "id": "model",
+      "lean_fragment": "qdTerm f M x (1, 0) (0, 1) +\n     qdTerm f M x (1, 0) (1, -1) +\n     qdTerm f M x (0, 1) (1, -1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "pure-lozenge",
+      "id": "moves",
+      "lean_fragment": "f M - f ((Equiv.swap x w) ∘ (Equiv.swap y z) ∘ M)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "liquid gap of Theorem 12.1",
+      "id": "state",
+      "lean_fragment": "(∃ M, qdMatching M ∧ f M ≠ 0) →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "liquid gap",
+      "id": "spectrum",
+      "lean_fragment": "∀ (E : ℝ) (f : QDCover m n → ℂ), 0 < E →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "gap of Theorem 12.1",
+      "id": "eigenvalue",
+      "lean_fragment": "(∀ M, qdMatching M → qdHamiltonian f M = (E : ℂ) * f M) →\n        g ≤ E",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "extend uniformly",
+      "id": "uniform",
+      "lean_fragment": "∃ (g : ℝ) (L : ℕ), 0 < g ∧ 32 ≤ L ∧",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "arbitrary aspect ratios",
+      "id": "geometry",
+      "lean_fragment": "∀ (m n : ℕ) [NeZero m] [NeZero n], L ≤ m → L ≤ n → Even (m * n) →",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-e20a4c1aa7ac948f7c5100c401cabf3c13cbe16d",
+  "reading": {
+    "en": {
+      "contribution": "The formulation counts each active lozenge once and tests positive eigenvalues on the full covering space. It distinguishes a uniform size threshold from one chosen separately for each shape bound.",
+      "credit": "Moessner and Sondhi introduced the underlying triangular lattice model. Ralko and coauthors studied its excitation gaps numerically. Xu proved the bounded-ratio estimate and asked whether the shape restriction can be removed.",
+      "motivation": "Can an increasingly long torus slow the liquid dynamics without limit even if its shorter side also grows?",
+      "statement": "Do there exist $g>0$ and an integer $L\\ge 32$ such that on every triangular torus of side lengths $m,n\\ge L$ with $mn$ even, every strictly positive eigenvalue $E$ of the unit-rate lozenge Hamiltonian $H^{(4)}$ satisfies $E\\ge g$? Both constants must be independent of the aspect ratio $\\max(m,n)/\\min(m,n)$.",
+      "title": "Uniform liquid gap for triangular lattice quantum dimers on tori of arbitrary aspect ratio"
+    },
+    "zh": {
+      "contribution": "表述中每个可翻转菱形只计一次，在全部覆盖空间上检查正特征值。尺寸门槛要对所有形状统一选取。",
+      "credit": "Moessner 和 Sondhi 提出了这一三角晶格模型。Ralko 等人数值研究了激发能隙。Xu 证明了长宽比有界时的估计，并问能否去掉这个限制。",
+      "motivation": "短边也在增长时，把环面拉得越来越长，能否让液相的弛豫时间无限增大？",
+      "statement": "是否存在常数 $g>0$ 和整数 $L\\ge 32$，使得对边长为 $m,n\\ge L$ 且 $mn$ 为偶数的每个三角晶格环面，单位速率菱形翻转哈密顿量 $H^{(4)}$ 的每个严格正特征值 $E$ 都满足 $E\\ge g$？两个常数都须独立于长宽比 $\\max(m,n)/\\min(m,n)$。",
+      "title": "任意长宽比环面上三角晶格量子二聚体液相的统一谱隙"
+    }
+  },
+  "repository": "lean4human/L4H-20261228-063433-6A8F-UniformLiquidGapForTriangularDimersAtArbitraryAspectRatios",
+  "review_scope": {
+    "boundary_cases": "One odd and one even period is allowed in either order. Two odd periods are excluded. Equal periods, exponentially different periods and periods divisible by four are allowed. Neither a frozen covering nor an amplitude supported only on invalid maps can produce a spurious positive eigenvalue.",
+    "correspondence": {
+      "conclusion": "The eigenvector is nonzero at a matching and obeys the eigenvalue equation at every matching. The amplitude function has a larger ambient domain for convenience. Restricting to matchings gives an eigenvector on the physical space because every accessed map is a matching. Every physical eigenvector extends by zero elsewhere. A single strictly positive lower bound applies to all positive eigenvalues on every allowed torus.",
+      "correspondence": "Each active pair contributes a positive semidefinite two-state Laplacian block. The Hamiltonian is Hermitian and has real nonnegative spectrum. By Proposition 2.1 the positive spectrum is the union over nontrivial flip components. By Theorem 11.1(a) these are exactly the liquid branches for arbitrary aspect ratios once both periods reach thirty-two. Frozen singletons contribute only zero. A lower bound on each positive eigenvalue is equivalent to the same bound on the least positive eigenvalue on each liquid branch, by restriction and extension by zero between blocks. Raising any eventual threshold to at least thirty-two does not affect existence. Theorem 12.1 already gives a common gap with a threshold depending on a ratio cap. Placing the threshold before both periods removes precisely this dependence.",
+      "definitions": "The two modular coordinates implement the periodic identification of Section 2.1. The six differences are the three listed unit directions and their negatives. Pairing every vertex with an adjacent partner by a fixed-point-free involution is equivalent to a perfect matching. A lozenge is a parallelogram spanned by two distinct unoriented unit directions. The three direction pairs account for its three orientations. Reversing the sign of a side simply translates the anchor to another corner. For fixed positive representatives the anchor is the unique corner with those two outgoing sides. At the sizes used here no length-two displacement wraps to zero. Consequently each boundary of two adjacent triangles occurs once.",
+      "hypotheses": "Write the four corners as x, y, w, z in cyclic order. The two tests encode the pairings xy with wz and xz with wy. Postcomposing the partner map by the disjoint swaps of x with w and y with z interchanges the two pairings and fixes every off-lozenge pair. Thus the output is again a covering. On an inactive lozenge the contribution is zero. On an active one it is the amplitude at the original matching minus that at the flipped matching, the term in equation (1) when both couplings are one.",
+      "reviewer": "site-review-xBIC-Or0W4h5G216NOkN3uPny3dJyN131oIkxIx7Q4Y",
+      "scope": "Only the final question is selected. The first question concerns stability under perturbations. No triangle or butterfly moves, variation of the diagonal fugacity, or spectral splitting under a perturbation enter this operator.",
+      "source_statement": "The second question of Problem (5) asks for the extension of Theorem 12.1 to all aspect ratios. That theorem explicitly equates a lower bound on the branch gaps with one on the smallest positive eigenvalue of the full pure-lozenge Hamiltonian. The choice of eigenvalue here follows the latter formulation."
+    },
+    "dependencies": "Mathlib supplies residues, products, finite sums, swaps and complex arithmetic. The partner map, flip terms, Hamiltonian and eigenvalue test are explicit in the file. The cited classification explains the equivalence to the branch reading and is not assumed as a Lean hypothesis.",
+    "domains": "Natural side lengths give an even number of vertices. The nonzero instances follow from the lower bounds. Amplitudes are complex. Both the eigenvalue and its proposed lower bound are real.",
+    "nonvacuity": "For any proposed size threshold take a larger even square. Match adjacent columns in pairs on each row. A square in the two coordinate directions spanning one paired column pair and two adjacent rows is flippable. The corresponding two-state block has positive trace and all the other blocks have nonnegative trace. The full Hamiltonian therefore has a positive eigenvalue.",
+    "preparer": "site-publication-e20a4c1aa7ac948f7c5100c401cabf3c13cbe16d",
+    "reviewer": "site-review-xBIC-Or0W4h5G216NOkN3uPny3dJyN131oIkxIx7Q4Y",
+    "source_sha256": "83f493093cb0fbbc0e3faef243aa6bd077c23a7f8f08ef73bce4591328282579",
+    "target_digest": "951bf811cd7efa5264d09d6c73d26d455f21f8d5c7847936361b603130fdced0"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Yuanda Xu"
+    ],
+    "locator": "Section 18, page 77, Problem (5), final clause on the pure-lozenge liquid gap",
+    "path": "README.md",
+    "prior_credit": "Moessner and Sondhi gave physical evidence for a liquid with a gap. Ralko and coauthors investigated finite clusters. Xu classified the liquid branches at arbitrary aspect ratios, proved the gap with a ratio-dependent size threshold and asked for a uniform extension.",
+    "revision": "e20a4c1aa7ac948f7c5100c401cabf3c13cbe16d",
+    "sha256": "83f493093cb0fbbc0e3faef243aa6bd077c23a7f8f08ef73bce4591328282579"
+  },
+  "source_digest": "83f493093cb0fbbc0e3faef243aa6bd077c23a7f8f08ef73bce4591328282579",
+  "sources": {
+    "README.md": {
+      "sha256": "83f493093cb0fbbc0e3faef243aa6bd077c23a7f8f08ef73bce4591328282579"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.Complex.Basic\nimport Mathlib.Data.ZMod.Basic\nimport Mathlib.Data.Fintype.Prod\nimport Mathlib.Logic.Equiv.Basic\n\nabbrev QDVertex (m n : ℕ) := ZMod m × ZMod n\nabbrev QDCover (m n : ℕ) := QDVertex m n → QDVertex m n\n\ndef qdNeighbor {m n : ℕ} (x y : QDVertex m n) : Prop :=\n  y - x = (1, 0) ∨ y - x = (0, 1) ∨ y - x = (1, -1) ∨\n  y - x = (-1, 0) ∨ y - x = (0, -1) ∨ y - x = (-1, 1)\n\ndef qdMatching {m n : ℕ} (M : QDCover m n) : Prop :=\n  ∀ x, M (M x) = x ∧ M x ≠ x ∧ qdNeighbor x (M x)\n\nnoncomputable def qdTerm {m n : ℕ} (f : QDCover m n → ℂ)\n    (M : QDCover m n) (x u v : QDVertex m n) : ℂ :=\n  let y := x + u\n  let z := x + v\n  let w := y + v\n  if (M x = y ∧ M w = z) ∨ (M x = z ∧ M w = y) then\n    f M - f ((Equiv.swap x w) ∘ (Equiv.swap y z) ∘ M)\n  else 0\n\nnoncomputable def qdHamiltonian {m n : ℕ} [NeZero m] [NeZero n]\n    (f : QDCover m n → ℂ) (M : QDCover m n) : ℂ :=\n  ∑ x : QDVertex m n,\n    (qdTerm f M x (1, 0) (0, 1) +\n     qdTerm f M x (1, 0) (1, -1) +\n     qdTerm f M x (0, 1) (1, -1))\n\ndef wishpool_target_prop : Prop :=\n  ∃ (g : ℝ) (L : ℕ), 0 < g ∧ 32 ≤ L ∧\n    ∀ (m n : ℕ) [NeZero m] [NeZero n], L ≤ m → L ≤ n → Even (m * n) →\n      ∀ (E : ℝ) (f : QDCover m n → ℂ), 0 < E →\n        (∃ M, qdMatching M ∧ f M ≠ 0) →\n        (∀ M, qdMatching M → qdHamiltonian f M = (E : ℂ) * f M) →\n        g ≤ E\n",
+    "state": "preparing",
+    "target_digest": "951bf811cd7efa5264d09d6c73d26d455f21f8d5c7847936361b603130fdced0"
+  },
+  "target_id": "proposition"
+}
