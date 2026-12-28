@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261228-063433-6A8F-UniformLiquidGapForTriangularDimersAtArbitraryAspectRatios",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "951bf811cd7efa5264d09d6c73d26d455f21f8d5c7847936361b603130fdced0",
+      "source": {
+        "revision": "e20a4c1aa7ac948f7c5100c401cabf3c13cbe16d",
+        "path": "README.md",
+        "sha256": "83f493093cb0fbbc0e3faef243aa6bd077c23a7f8f08ef73bce4591328282579",
+        "authors": [
+          "Yuanda Xu"
+        ],
+        "locator": "Section 18, page 77, Problem (5), final clause on the pure-lozenge liquid gap",
+        "prior_credit": "Moessner and Sondhi gave physical evidence for a liquid with a gap. Ralko and coauthors investigated finite clusters. Xu classified the liquid branches at arbitrary aspect ratios, proved the gap with a ratio-dependent size threshold and asked for a uniform extension."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist $g>0$ and an integer $L\\ge 32$ such that on every triangular torus of side lengths $m,n\\ge L$ with $mn$ even, every strictly positive eigenvalue $E$ of the unit-rate lozenge Hamiltonian $H^{(4)}$ satisfies $E\\ge g$? Both constants must be independent of the aspect ratio $\\max(m,n)/\\min(m,n)$.",
+          "title": "Uniform liquid gap for triangular lattice quantum dimers on tori of arbitrary aspect ratio",
+          "value": "This asks whether an extremely long direction can create slow relaxation even when both periods are large."
+        },
+        "zh": {
+          "statement": "是否存在常数 $g>0$ 和整数 $L\\ge 32$，使得对边长为 $m,n\\ge L$ 且 $mn$ 为偶数的每个三角晶格环面，单位速率菱形翻转哈密顿量 $H^{(4)}$ 的每个严格正特征值 $E$ 都满足 $E\\ge g$？两个常数都须独立于长宽比 $\\max(m,n)/\\min(m,n)$。",
+          "title": "任意长宽比环面上三角晶格量子二聚体液相的统一谱隙",
+          "value": "即使两个周期都很大，沿一个方向无限拉长环面是否仍会引起缓慢弛豫？"
+        }
+      }
+    }
+  }
 }
